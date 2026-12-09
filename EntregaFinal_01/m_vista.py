@@ -104,23 +104,3 @@ def func_imprime_grillaRegistros( registro_headers, registros, tituloSobreGrilla
 		func_imprime_grillaRegistros_unRegistro( registro_headers, registro )
 	#}
 #}
-
-#def func_busqueda_imprime_tablaProductos_header():
-#	texto = (
-#		func_color_rgb('(↓ or: posición original)',COLOR_RGB_GREY_1,None)+'\n'+
-#		f"{'or':<2} | {'Nombre':<{tablaAnchoCol_gd}} | {'Categoría':<{tablaAnchoCol_md}} | {'Precio ($)':<{tablaAnchoCol_ch}}"
-#		'\n'+
-#		'-'*(2+(3*3)+(1*tablaAnchoCol_gd)+(1*tablaAnchoCol_md)+(1*tablaAnchoCol_ch))
-#	)
-#	print(func_color_rgb(texto,COLOR_RGB_CIAN_2,None),end='')
-#	print()
-##}
-
-#def func_busqueda_imprime_tablaProductos_unRegistro(p):
-#	posicionEnOriginal =  p[0] + 1 #i: indiceEnQueGenero → n: i+1 para que muestre iniciando desde 1.
-#	texto = f'{posicionEnOriginal:>2} | {p[1]:<{tablaAnchoCol_gd}} | {p[2]:<{tablaAnchoCol_md}} | {p[3]:>{tablaAnchoCol_ch}}'
-#	print(func_color_rgb(texto,COLOR_RGB_CIAN_2,None))
-##}
-
-
-
