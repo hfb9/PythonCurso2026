@@ -101,67 +101,6 @@ def func_ingresoYValidacion( tipo, nombreDeCampoACargar, comentario='') :
 
 
 
-#___Comparacion Str___ __________________________________________________
-
-def func_comparacion_2Textos_siExacto_caseInsensitive( texto1, texto2 ):
-	flag_coinciden = texto1.strip().lower() == texto2.strip().lower()
-	return flag_coinciden
-#}
-
-def func_comparacion_2Textos_siIncluido_caseInsensitive( texto1, texto2 ):
-	flag_coinciden = texto1.strip().lower() in texto2.strip().lower()
-	return flag_coinciden
-#}
-
-#def func_busqueda_siExacto_caseInsensitive( conexion, tabla, texto ):
-#	'''
-#	[Parametros]
-#	 ·conexion a DB: donde buscar.
-#	 ·texto: (texto de campo nombre).
-#
-#	'''
-#	cursor.execute("SELECT id, nombre FROM "+tabla+" WHERE nombre = ?", (nombre_busqueda,))
-#	alumnos = cursor.fetchall()
-#	if not alumnos:
-#		print(Fore.YELLOW + "[INFO] No se encontraron alumnos	con ese nombre.")
-#		return
-#	#}
-#	print(Fore.GREEN + f"\n=== Alumnos con el nombre '{nombre_busqueda}' ===")
-#	for alumno in alumnos:
-#		print(Fore.WHITE + f"ID: {alumno[0]}, Nombre: {alumno[1]} {alumno[2]}, Edad: {alumno[3]}, Curso: {alumno[4]}, Email: {alumno[5]}" )
-##}
-
-#def func_busqueda_siIncluido_caseInsensitive( texto, lista ):
-#	'''
-#	[Parametros]
-#	 ·texto: String a buscar.
-#	 ·lista: Lista donde buscar.
-#	_
-#	Itera cada registro de 'lista', cada uno corresponde a un Producto con sus propiedades Nombre, Categoría, Precio,
-#	en cada iteración, compara el 'texto' ingresado con la propiedad o campo 'Nombre', si hay coincidencia "con alguna parte" del string (no exacta), lo agrega a una Lista de resultado que devolverá.
-#	(Case-Insensitive)
-#	agrega entero, con su campo Nombre pero tambien sus otros 2 (categoria y precio).
-#	[!] Lo que no tendrá será nro ya que aqui se pierde consistencia con los indices originales.
-#	'''
-#	lista_provisoria = []
-#	for indice,producto in enumerate(lista):
-#		if func_comparacion_2Textos_siIncluido_caseInsensitive(texto, producto[KEY_NOMBRE]):
-#			registro_provisorio = [indice] #indice de registro en su Lista original (Productos)
-#			registro_provisorio.extend(producto)
-#			#[Notas] registro_provisorio = [indice, /nombre/,/categoria/,/precio/]
-#			lista_provisoria.append(registro_provisorio)
-#		#}
-#	#}
-#	return lista_provisoria
-##}
-
-
-
-#___…___ __________________________________________________
-
-
-
-
 #___Varias - Generales___ __________________________________________________
 
 def func_detieneHastaPulsarEnter( mensaje=None ):
@@ -175,7 +114,3 @@ def func_detieneHastaPulsarEnter( mensaje=None ):
 
 
 #___Varias - Puntuales___ __________________________________________________
-
-def inicializa_Lista():
-	return []
-#}
