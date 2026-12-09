@@ -10,6 +10,12 @@ def func_limpiaPantalla():
 	os.system("cls" if os.name == "nt" else "clear")
 #}
 
+
+#____________________________________________________________________
+#___↓ No en uso___ __________________________________________________
+
+
+
 #___CursorTexto___ __________________________________________________
 def cursorTexto( direccion, repeticiones=1 ):
 	'''
