@@ -29,10 +29,10 @@ from m_vista import *                   #Tablas, Cuadros contenedores de texto, 
 
 
 #___Sprite___
-spaceInv_A_colorRGB = COLOR_RGB_CIAN_1 #sin COLOR_PREFIJO = "\033["; COLOR_SUFIJO = "m"; COLOR_RGB_PREFIJO = '38;2;' COLOR_RESET = COLOR_PREFIJO+"0"+COLOR_SUFIJO 
-spaceInv_A_conEstados_matriz = [[],[]]
-spaceInv_A_conEstados_matriz[0] = m_funciones_graficosH.func_inicializa_sprite( spaceInv_A_est0 )
-spaceInv_A_conEstados_matriz[1] = m_funciones_graficosH.func_inicializa_sprite( spaceInv_A_est1 )
+#spaceInv_A_colorRGB = COLOR_RGB_CIAN_1 #sin COLOR_PREFIJO = "\033["; COLOR_SUFIJO = "m"; COLOR_RGB_PREFIJO = '38;2;' COLOR_RESET = COLOR_PREFIJO+"0"+COLOR_SUFIJO 
+#spaceInv_A_conEstados_matriz = [[],[]]
+#spaceInv_A_conEstados_matriz[0] = m_funciones_graficosH.func_inicializa_sprite( spaceInv_A_est0 )
+#spaceInv_A_conEstados_matriz[1] = m_funciones_graficosH.func_inicializa_sprite( spaceInv_A_est1 )
 
 
 
