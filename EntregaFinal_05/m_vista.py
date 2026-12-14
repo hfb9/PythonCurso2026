@@ -7,7 +7,7 @@ from m_configuracion import *           #Parametros iniciales, Constantes global
 #___Vista___ __________________________________________________
 
 def func_header():
-	texto = 'Alumno: Hernán Biglieri | 2026 2do cuatrimestre | v2026-12-11d'
+	texto = 'Alumno: Hernán Biglieri | 2026 2do cuatrimestre | v2026-12-12a'
 	#•Opcion (a)
 		#width = len(texto)
 		#cuadro = (
